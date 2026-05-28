@@ -1,0 +1,11 @@
+Copyright (c) 2026 Baraa Khaled
+
+All rights reserved.
+
+Permission is granted to use this software as an end user.
+
+You may not copy, modify, distribute, publish, sell, sublicense, or use the source code of this software in another project without written permission from the copyright owner.
+
+You may not upload, rebrand, or redistribute this software or any modified version of it.
+
+This software is provided "as is", without warranty of any kind.

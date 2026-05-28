@@ -1,0 +1,9 @@
+namespace Kivo.Pages;
+
+public partial class PrivacyPolicyPage : ContentPage
+{
+	public PrivacyPolicyPage()
+	{
+		InitializeComponent();
+	}
+}

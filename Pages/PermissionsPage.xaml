@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Kivo.Pages.PermissionsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Permissions"
+    BackgroundColor="{AppThemeBinding Light=#F3F7F5, Dark=#0F1115}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="18,18,18,28" Spacing="12">
+            <Label Text="Permissions"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+
+            <Label Text="Notification Permission"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+
+            <Label Text="Kivo uses notifications only to remind users about:"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}" />
+
+            <Label Text="- Shopping tasks&#10;- Low stock items&#10;- Expiration dates"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}" />
+
+            <Label Text="Kivo does not use notifications for spam, ads, or third-party marketing."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Internet / Network"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo is designed to work offline. It does not request internet permission. When you choose to share content (like a shopping list or PDF), Android shows the system share sheet and you pick the destination app."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="What Kivo Does Not Access"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo does not request access to your contacts, camera, microphone, call logs, SMS, or precise location."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

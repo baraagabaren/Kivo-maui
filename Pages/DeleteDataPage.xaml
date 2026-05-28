@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Kivo.Pages.DeleteDataPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:loc="clr-namespace:Kivo"
+    Title="{loc:Translate Key=DeleteData_Title}"
+    BackgroundColor="{AppThemeBinding Light=#F3F7F5, Dark=#0F1115}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="18,18,18,28" Spacing="12">
+            <Label Text="{loc:Translate Key=DeleteData_Title}"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+
+            <Label Text="{loc:Translate Key=DeleteData_Subtitle1}"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+            
+            <Label Text="{loc:Translate Key=DeleteData_Subtitle2}"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Border BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}"
+                    Stroke="{AppThemeBinding Light=#DCE6E1, Dark=#2B3240}"
+                    StrokeThickness="1"
+                    Padding="14,12">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="8" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{loc:Translate Key=DeleteData_DeletedFromPhone}"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+                    <Label Text="{loc:Translate Key=DeleteData_DeletedList}"
+                           TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Button x:Name="DeleteButton"
+                    Text="{loc:Translate Key=DeleteData_Button}"
+                    BackgroundColor="{AppThemeBinding Light=#B3261E, Dark=#FFB4AB}"
+                    TextColor="{AppThemeBinding Light=#FFFFFF, Dark=#3A0A06}"
+                    CornerRadius="8"
+                    HeightRequest="48"
+                    Clicked="OnDeleteClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

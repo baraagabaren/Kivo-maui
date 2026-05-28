@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Kivo.Pages.TermsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Terms of Use"
+    BackgroundColor="{AppThemeBinding Light=#F3F7F5, Dark=#0F1115}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="18,18,18,28" Spacing="12">
+            <Label Text="Terms of Use"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+
+            <Label Text="Effective Date: May 9, 2026"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}" />
+
+            <Label Text="By downloading or using Kivo, you agree to these Terms of Use. If you do not agree, do not use the app."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="License"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="You are granted a personal, non-exclusive, non-transferable license to use Kivo on your device for personal, non-commercial purposes."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Your Responsibilities"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="- Enter accurate information when possible&#10;- Review item quantities, prices, and expiration dates yourself&#10;- Manage your device, backups, and local data security&#10;- Use the app only for lawful purposes"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="No Professional Advice"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo is an organization and reminder tool only. It does not provide financial, legal, tax, medical, or food safety advice."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+            
+            <Label Text="Acceptable Use"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="You agree not to misuse the app, interfere with its operation, attempt unauthorized access, or unlawfully reverse engineer the app."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Third-Party Services"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="If you choose to share a shopping list or export/share a PDF, Android opens the system share sheet and you choose the app that receives the content. Those apps may have their own terms and privacy policies."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Language"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo can be used in multiple languages. Changing the app language changes the app interface only and does not change or translate the items, recipes, or notes you entered."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="No Guarantees"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo is provided as is, without warranties or guarantees. Data accuracy depends on user input, device settings, and app behavior."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Limitation of Liability"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="To the maximum extent allowed by law, the developer of Kivo is not liable for losses, damages, missed reminders, inaccurate records, food spoilage, budgeting decisions, or other outcomes resulting from use of the app."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Changes and Availability"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo features and these terms may change in future updates. The app may be modified, suspended, or discontinued at any time. If these terms change, the effective date will be updated."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Contact"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Questions about these terms? Contact: support@example.com"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

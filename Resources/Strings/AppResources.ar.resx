@@ -1,0 +1,632 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="Tabs_Settings" xml:space="preserve">
+    <value>الإعدادات</value>
+  </data>
+  <data name="Tabs_Inventory" xml:space="preserve">
+    <value>المخزون</value>
+  </data>
+  <data name="Tabs_Usage" xml:space="preserve">
+    <value>الاستخدام</value>
+  </data>
+  <data name="Tabs_Recipes" xml:space="preserve">
+    <value>الوصفات</value>
+  </data>
+  <data name="Tabs_Shopping" xml:space="preserve">
+    <value>التسوق</value>
+  </data>
+  <data name="Tabs_Stats" xml:space="preserve">
+    <value>إحصاءات</value>
+  </data>
+
+  <data name="Inventory_Title" xml:space="preserve">
+    <value>المخزون</value>
+  </data>
+  <data name="UsageLog_Title" xml:space="preserve">
+    <value>سجل الاستخدام</value>
+  </data>
+  <data name="Recipes_Title" xml:space="preserve">
+    <value>الوصفات</value>
+  </data>
+  <data name="ShoppingList_Title" xml:space="preserve">
+    <value>قائمة التسوق</value>
+  </data>
+  <data name="Statistics_Title" xml:space="preserve">
+    <value>الإحصاءات</value>
+  </data>
+
+  <data name="Settings_Title" xml:space="preserve">
+    <value>الإعدادات</value>
+  </data>
+  <data name="Settings_Close" xml:space="preserve">
+    <value>إغلاق</value>
+  </data>
+  <data name="Settings_Subtitle" xml:space="preserve">
+    <value>يتبع Kivo سمة هاتفك تلقائيا.</value>
+  </data>
+  <data name="Settings_Appearance" xml:space="preserve">
+    <value>المظهر</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>السمة</value>
+  </data>
+  <data name="Settings_ThemeDesc" xml:space="preserve">
+    <value>استخدام سمة الهاتف.</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>داكن</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>فاتح</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>النظام</value>
+  </data>
+
+  <data name="Settings_Language" xml:space="preserve">
+    <value>اللغة</value>
+  </data>
+  <data name="Settings_LanguageDesc" xml:space="preserve">
+    <value>اختر اللغة التي تريد أن يستخدمها Kivo.</value>
+  </data>
+  <data name="Settings_ChooseLanguage" xml:space="preserve">
+    <value>اختر اللغة</value>
+  </data>
+  <data name="Settings_ApplyLanguage" xml:space="preserve">
+    <value>تطبيق اللغة</value>
+  </data>
+  <data name="Settings_LanguageStatusFormat" xml:space="preserve">
+    <value>اللغة: {0}.</value>
+  </data>
+
+  <data name="Settings_Currency" xml:space="preserve">
+    <value>العملة</value>
+  </data>
+  <data name="Settings_ChooseCurrency" xml:space="preserve">
+    <value>اختر العملة</value>
+  </data>
+  <data name="Settings_SaveCurrency" xml:space="preserve">
+    <value>حفظ العملة</value>
+  </data>
+  <data name="Settings_CurrencyStatusFormat" xml:space="preserve">
+    <value>العملة: {0}.</value>
+  </data>
+
+  <data name="Settings_ReminderTitle" xml:space="preserve">
+    <value>تذكير التسوق</value>
+  </data>
+  <data name="Settings_ReminderSubtitle" xml:space="preserve">
+    <value>اختر اليوم والوقت الذي تريد أن يذكرك به Kivo.</value>
+  </data>
+  <data name="Settings_Notifications" xml:space="preserve">
+    <value>الإشعارات</value>
+  </data>
+  <data name="Settings_ReminderDayTitle" xml:space="preserve">
+    <value>يوم التسوق</value>
+  </data>
+  <data name="Settings_TurnOff" xml:space="preserve">
+    <value>إيقاف</value>
+  </data>
+  <data name="Settings_SaveReminder" xml:space="preserve">
+    <value>حفظ التذكير</value>
+  </data>
+  <data name="Settings_ReminderStatusNone" xml:space="preserve">
+    <value>لم يتم تعيين تذكير للتسوق.</value>
+  </data>
+  <data name="Settings_ReminderStatusFormat" xml:space="preserve">
+    <value>تذكير: {0} في {1}.</value>
+  </data>
+
+  <data name="Settings_StorageTitle" xml:space="preserve">
+    <value>التخزين</value>
+  </data>
+  <data name="Settings_StorageSubtitle" xml:space="preserve">
+    <value>تبقى بيانات المخزون والوصفات والاستخدام وقائمة التسوق على هذا الهاتف في SQLite.</value>
+  </data>
+
+  <data name="Settings_PrivacyLegalTitle" xml:space="preserve">
+    <value>الخصوصية والقانون</value>
+  </data>
+  <data name="Settings_PrivacyLegalSubtitle" xml:space="preserve">
+    <value>راجع سياسة البيانات المحلية وشروط الاستخدام والأذونات وخيارات الحذف في Kivo.</value>
+  </data>
+  <data name="Settings_PrivacyPolicy" xml:space="preserve">
+    <value>سياسة الخصوصية</value>
+  </data>
+  <data name="Settings_TermsOfUse" xml:space="preserve">
+    <value>شروط الاستخدام</value>
+  </data>
+  <data name="Settings_Disclaimer" xml:space="preserve">
+    <value>إخلاء مسؤولية</value>
+  </data>
+  <data name="Settings_Permissions" xml:space="preserve">
+    <value>الأذونات</value>
+  </data>
+  <data name="Settings_ContactUs" xml:space="preserve">
+    <value>اتصل بنا</value>
+  </data>
+  <data name="Settings_DeleteAllData" xml:space="preserve">
+    <value>حذف جميع البيانات</value>
+  </data>
+
+  <data name="Common_OK" xml:space="preserve">
+    <value>موافق</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>إلغاء</value>
+  </data>
+  <data name="Common_Save" xml:space="preserve">
+    <value>حفظ</value>
+  </data>
+  <data name="Common_Delete" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="Common_Close" xml:space="preserve">
+    <value>إغلاق</value>
+  </data>
+  <data name="Common_Edit" xml:space="preserve">
+    <value>تعديل</value>
+  </data>
+  <data name="Common_Quantity" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="Common_EnterValidNumber" xml:space="preserve">
+    <value>يرجى إدخال رقم صحيح.</value>
+  </data>
+  <data name="Common_DeleteItemTitle" xml:space="preserve">
+    <value>حذف عنصر</value>
+  </data>
+  <data name="Common_NoPrice" xml:space="preserve">
+    <value>بدون سعر</value>
+  </data>
+  <data name="Common_NoTotal" xml:space="preserve">
+    <value>بدون إجمالي</value>
+  </data>
+  <data name="Common_NoExpirationDate" xml:space="preserve">
+    <value>بدون تاريخ انتهاء</value>
+  </data>
+  <data name="Common_ExpiresFormat" xml:space="preserve">
+    <value>ينتهي: {0}</value>
+  </data>
+  <data name="Common_ExpiredFormat" xml:space="preserve">
+    <value>منتهي: {0}</value>
+  </data>
+  <data name="Common_PdfExportTitle" xml:space="preserve">
+    <value>تصدير PDF</value>
+  </data>
+  <data name="Common_PdfExportFailedFormat" xml:space="preserve">
+    <value>تعذر تصدير PDF: {0}</value>
+  </data>
+
+  <data name="Inventory_Subtitle" xml:space="preserve">
+    <value>تابع ما لديك، الأسعار، وتواريخ الانتهاء.</value>
+  </data>
+  <data name="Inventory_ExportPdf" xml:space="preserve">
+    <value>تصدير PDF</value>
+  </data>
+  <data name="Inventory_PdfTitle" xml:space="preserve">
+    <value>PDF المخزون</value>
+  </data>
+  <data name="Inventory_NewItem" xml:space="preserve">
+    <value>عنصر جديد</value>
+  </data>
+  <data name="Inventory_Placeholder_ItemName" xml:space="preserve">
+    <value>اسم العنصر (مثلا: حليب)</value>
+  </data>
+  <data name="Inventory_Placeholder_Quantity" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="Inventory_Placeholder_LowStock" xml:space="preserve">
+    <value>انخفاض المخزون عند</value>
+  </data>
+  <data name="Inventory_Placeholder_Category" xml:space="preserve">
+    <value>الفئة</value>
+  </data>
+  <data name="Inventory_Placeholder_Unit" xml:space="preserve">
+    <value>الوحدة</value>
+  </data>
+  <data name="Inventory_Placeholder_Price" xml:space="preserve">
+    <value>السعر</value>
+  </data>
+  <data name="Inventory_Placeholder_Expiration" xml:space="preserve">
+    <value>تاريخ الانتهاء (YYYY-MM-DD)</value>
+  </data>
+  <data name="Inventory_Placeholder_Notes" xml:space="preserve">
+    <value>ملاحظات</value>
+  </data>
+  <data name="Inventory_AddItem" xml:space="preserve">
+    <value>إضافة</value>
+  </data>
+  <data name="Inventory_CurrentStock" xml:space="preserve">
+    <value>المخزون الحالي</value>
+  </data>
+  <data name="Inventory_TrackedCountFormat" xml:space="preserve">
+    <value>{0} عنصر</value>
+  </data>
+  <data name="Inventory_Empty" xml:space="preserve">
+    <value>لا توجد عناصر مخزون بعد.</value>
+  </data>
+  <data name="Inventory_OnHand" xml:space="preserve">
+    <value>المتوفر</value>
+  </data>
+  <data name="Inventory_LowAt" xml:space="preserve">
+    <value>منخفض عند</value>
+  </data>
+  <data name="Inventory_Status_InStock" xml:space="preserve">
+    <value>متوفر</value>
+  </data>
+  <data name="Inventory_Status_LowStock" xml:space="preserve">
+    <value>مخزون منخفض</value>
+  </data>
+  <data name="Inventory_Status_OutOfStock" xml:space="preserve">
+    <value>غير متوفر</value>
+  </data>
+  <data name="Inventory_RunOut_OutNow" xml:space="preserve">
+    <value>ينفد الآن</value>
+  </data>
+  <data name="Inventory_RunOut_Format" xml:space="preserve">
+    <value>يتوقع أن ينفد بحلول {0} ({1} أيام)</value>
+  </data>
+  <data name="Inventory_RunOut_AddUsage" xml:space="preserve">
+    <value>أضف بعض الاستخدام للحصول على توقع النفاد.</value>
+  </data>
+  <data name="Inventory_DeleteItemConfirmFormat" xml:space="preserve">
+    <value>حذف '{0}' من المخزون؟</value>
+  </data>
+
+  <data name="UsageLog_Subtitle" xml:space="preserve">
+    <value>سجل ما خرج من الرف لتبقى توقعات النفاد مفيدة.</value>
+  </data>
+  <data name="UsageLog_PromptTitle" xml:space="preserve">
+    <value>ماذا استخدمت؟</value>
+  </data>
+  <data name="UsageLog_PromptSubtitle" xml:space="preserve">
+    <value>سجل عنصرا واحدا أو وصفة من مكان واحد.</value>
+  </data>
+  <data name="UsageLog_LogUsageButton" xml:space="preserve">
+    <value>تسجيل الاستخدام</value>
+  </data>
+  <data name="UsageLog_RecentUsage" xml:space="preserve">
+    <value>الاستخدام الأخير</value>
+  </data>
+  <data name="UsageLog_EntriesCountFormat" xml:space="preserve">
+    <value>{0} سجلات</value>
+  </data>
+  <data name="UsageLog_Empty" xml:space="preserve">
+    <value>لا يوجد استخدام مسجل بعد.</value>
+  </data>
+  <data name="UsageLog_UsedLabel" xml:space="preserve">
+    <value>المستخدم</value>
+  </data>
+  <data name="UsageLog_Choice_Title" xml:space="preserve">
+    <value>تسجيل الاستخدام</value>
+  </data>
+  <data name="UsageLog_Choice_Subtitle" xml:space="preserve">
+    <value>اختر كيف تريد تسجيل ما تم استخدامه.</value>
+  </data>
+  <data name="UsageLog_Choice_LogItem" xml:space="preserve">
+    <value>تسجيل عنصر</value>
+  </data>
+  <data name="UsageLog_Choice_UseRecipe" xml:space="preserve">
+    <value>استخدام وصفة</value>
+  </data>
+  <data name="UsageLog_Item_Title" xml:space="preserve">
+    <value>تسجيل عنصر</value>
+  </data>
+  <data name="UsageLog_Item_Subtitle" xml:space="preserve">
+    <value>اضغط على كمية معتادة أو أدخل كمية مختلفة.</value>
+  </data>
+  <data name="UsageLog_Item_CustomAmount" xml:space="preserve">
+    <value>كمية مخصصة</value>
+  </data>
+  <data name="UsageLog_Item_ChooseItem" xml:space="preserve">
+    <value>اختر عنصرا</value>
+  </data>
+  <data name="UsageLog_Item_AmountUsed" xml:space="preserve">
+    <value>الكمية المستخدمة</value>
+  </data>
+  <data name="UsageLog_Item_Note" xml:space="preserve">
+    <value>ملاحظة</value>
+  </data>
+  <data name="UsageLog_RecipeSearch_Title" xml:space="preserve">
+    <value>استخدام وصفة</value>
+  </data>
+  <data name="UsageLog_RecipeSearch_Subtitle" xml:space="preserve">
+    <value>ابحث واختر الوصفة لتسجيلها.</value>
+  </data>
+  <data name="UsageLog_RecipeSearch_Placeholder" xml:space="preserve">
+    <value>ابحث عن اسم الوصفة</value>
+  </data>
+  <data name="UsageLog_RecipeSearch_Empty" xml:space="preserve">
+    <value>لا توجد وصفات تطابق هذا البحث.</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_Subtitle" xml:space="preserve">
+    <value>عدل الكميات أو أزل تحديد المكونات لهذا الاستخدام فقط. لن تتغير الوصفة المحفوظة.</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_ItemName" xml:space="preserve">
+    <value>اسم عنصر المخزون</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_Amount" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_Unit" xml:space="preserve">
+    <value>الوحدة</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_AddOneTime" xml:space="preserve">
+    <value>إضافة عنصر لمرة واحدة</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_LogRecipe" xml:space="preserve">
+    <value>تسجيل الوصفة</value>
+  </data>
+  <data name="UsageLog_QuickUseNote" xml:space="preserve">
+    <value>استخدام سريع</value>
+  </data>
+
+  <data name="Recipes_Subtitle" xml:space="preserve">
+    <value>احتفظ بخطط وصفات بسيطة مرتبطة بقائمة التسوق.</value>
+  </data>
+  <data name="Recipes_NewRecipe" xml:space="preserve">
+    <value>وصفة جديدة</value>
+  </data>
+  <data name="Recipes_Placeholder_Name" xml:space="preserve">
+    <value>اسم الوصفة</value>
+  </data>
+  <data name="Recipes_Placeholder_Ingredients" xml:space="preserve">
+    <value>المكونات، سطر لكل عنصر، مثلا: 2 عدد بيض</value>
+  </data>
+  <data name="Recipes_Placeholder_Instructions" xml:space="preserve">
+    <value>الطريقة</value>
+  </data>
+  <data name="Recipes_SaveRecipe" xml:space="preserve">
+    <value>حفظ الوصفة</value>
+  </data>
+  <data name="Recipes_SavedRecipes" xml:space="preserve">
+    <value>الوصفات المحفوظة</value>
+  </data>
+  <data name="Recipes_CountFormat" xml:space="preserve">
+    <value>{0} وصفات</value>
+  </data>
+  <data name="Recipes_Empty" xml:space="preserve">
+    <value>لا توجد وصفات محفوظة بعد.</value>
+  </data>
+  <data name="Recipes_IngredientsLabel" xml:space="preserve">
+    <value>المكونات</value>
+  </data>
+  <data name="Recipes_InstructionsLabel" xml:space="preserve">
+    <value>الطريقة</value>
+  </data>
+  <data name="Recipes_AddToShoppingList" xml:space="preserve">
+    <value>إضافة المكونات إلى قائمة التسوق</value>
+  </data>
+  <data name="Recipes_EditTitle" xml:space="preserve">
+    <value>تعديل الوصفة</value>
+  </data>
+  <data name="Recipes_EditUnavailable" xml:space="preserve">
+    <value>تعديل الوصفات غير متاح حاليا.</value>
+  </data>
+  <data name="Recipes_DeleteTitle" xml:space="preserve">
+    <value>حذف الوصفة</value>
+  </data>
+  <data name="Recipes_DeleteConfirmFormat" xml:space="preserve">
+    <value>حذف '{0}'؟ لا يمكن التراجع عن هذا.</value>
+  </data>
+
+  <data name="RecipeEdit_Title" xml:space="preserve">
+    <value>تعديل الوصفة</value>
+  </data>
+  <data name="RecipeEdit_Header" xml:space="preserve">
+    <value>تعديل الوصفة</value>
+  </data>
+  <data name="RecipeEdit_Placeholder_Name" xml:space="preserve">
+    <value>اسم الوصفة</value>
+  </data>
+  <data name="RecipeEdit_Placeholder_Ingredients" xml:space="preserve">
+    <value>المكونات، سطر لكل عنصر، مثلا: 2 عدد بيض</value>
+  </data>
+  <data name="RecipeEdit_Placeholder_Instructions" xml:space="preserve">
+    <value>الطريقة</value>
+  </data>
+  <data name="RecipeEdit_NameTitle" xml:space="preserve">
+    <value>اسم الوصفة</value>
+  </data>
+  <data name="RecipeEdit_NameRequired" xml:space="preserve">
+    <value>يرجى إدخال اسم الوصفة.</value>
+  </data>
+
+  <data name="Shopping_Subtitle" xml:space="preserve">
+    <value>تضاف العناصر المستخدمة تلقائيا، وتبقى العناصر المشتراة مشطوبة حتى يتم مسحها.</value>
+  </data>
+  <data name="Shopping_AddItemTitle" xml:space="preserve">
+    <value>إضافة عنصر</value>
+  </data>
+  <data name="Shopping_Placeholder_Item" xml:space="preserve">
+    <value>عنصر للتسوق</value>
+  </data>
+  <data name="Shopping_Placeholder_Quantity" xml:space="preserve">
+    <value>الكمية</value>
+  </data>
+  <data name="Shopping_Placeholder_Unit" xml:space="preserve">
+    <value>الوحدة</value>
+  </data>
+  <data name="Shopping_Placeholder_Price" xml:space="preserve">
+    <value>السعر</value>
+  </data>
+  <data name="Shopping_AddToList" xml:space="preserve">
+    <value>إضافة إلى القائمة</value>
+  </data>
+  <data name="Shopping_SuggestLowStock" xml:space="preserve">
+    <value>اقتراح نقص المخزون</value>
+  </data>
+  <data name="Shopping_ClearBought" xml:space="preserve">
+    <value>مسح المشتريات</value>
+  </data>
+  <data name="Shopping_ShareButton" xml:space="preserve">
+    <value>مشاركة القائمة</value>
+  </data>
+  <data name="Shopping_ExportPdfButton" xml:space="preserve">
+    <value>تصدير PDF</value>
+  </data>
+  <data name="Shopping_ItemsToBuyTitle" xml:space="preserve">
+    <value>عناصر للشراء</value>
+  </data>
+  <data name="Shopping_OpenCountFormat" xml:space="preserve">
+    <value>{0} مفتوح</value>
+  </data>
+  <data name="Shopping_Empty" xml:space="preserve">
+    <value>لا توجد عناصر تسوق بعد.</value>
+  </data>
+  <data name="Shopping_SetQuantityFormat" xml:space="preserve">
+    <value>تعيين كمية {0}</value>
+  </data>
+  <data name="Shopping_ShareTitle" xml:space="preserve">
+    <value>قائمة تسوق Kivo</value>
+  </data>
+  <data name="Shopping_PdfTitle" xml:space="preserve">
+    <value>PDF قائمة التسوق</value>
+  </data>
+  <data name="Shopping_Share_ToBuy" xml:space="preserve">
+    <value>للشراء</value>
+  </data>
+  <data name="Shopping_Share_AlreadyBought" xml:space="preserve">
+    <value>تم الشراء</value>
+  </data>
+  <data name="Shopping_ExpiringSoonTitle" xml:space="preserve">
+    <value>منتهي / ينتهي قريبا</value>
+  </data>
+
+  <data name="Stats_Subtitle" xml:space="preserve">
+    <value>تابع إنفاق التسوق، أكثر المشتريات، والطعام الذي يحتاج انتباها.</value>
+  </data>
+  <data name="Stats_ThisMonth" xml:space="preserve">
+    <value>هذا الشهر</value>
+  </data>
+  <data name="Stats_LastMonth" xml:space="preserve">
+    <value>الشهر الماضي</value>
+  </data>
+  <data name="Stats_NoHistory" xml:space="preserve">
+    <value>لا توجد بيانات كافية بعد.</value>
+  </data>
+  <data name="Stats_SameSpending" xml:space="preserve">
+    <value>نفس الإنفاق مثل الشهر الماضي.</value>
+  </data>
+  <data name="Stats_SavedVsLastMonthFormat" xml:space="preserve">
+    <value>وفرت {0} مقارنة بالشهر الماضي.</value>
+  </data>
+  <data name="Stats_SpentMoreFormat" xml:space="preserve">
+    <value>أنفقت {0} أكثر من الشهر الماضي.</value>
+  </data>
+  <data name="Stats_TopBoughtTitle" xml:space="preserve">
+    <value>الأكثر شراء</value>
+  </data>
+  <data name="Stats_TopBoughtEmpty" xml:space="preserve">
+    <value>لم يتم تسجيل مشتريات بعد.</value>
+  </data>
+  <data name="Stats_ExpiringSoonTitle" xml:space="preserve">
+    <value>ينتهي قريبا</value>
+  </data>
+  <data name="Stats_ExpiringSoonEmpty" xml:space="preserve">
+    <value>لا شيء ينتهي خلال الأيام السبعة القادمة.</value>
+  </data>
+
+  <data name="DeleteData_Title" xml:space="preserve">
+    <value>حذف جميع البيانات</value>
+  </data>
+  <data name="DeleteData_Subtitle1" xml:space="preserve">
+    <value>هذا سيحذف بيانات Kivo المخزنة على هذا الجهاز نهائيا.</value>
+  </data>
+  <data name="DeleteData_Subtitle2" xml:space="preserve">
+    <value>لا يمكن التراجع عن هذا الإجراء.</value>
+  </data>
+  <data name="DeleteData_DeletedFromPhone" xml:space="preserve">
+    <value>سيتم حذف ما يلي من هذا الهاتف:</value>
+  </data>
+  <data name="DeleteData_DeletedList" xml:space="preserve">
+    <value>- المخزون&#10;- سجل الاستخدام&#10;- الوصفات&#10;- قائمة التسوق&#10;- سجل المشتريات والإحصاءات&#10;- إعدادات التذكير&#10;- إعدادات التطبيق</value>
+  </data>
+  <data name="DeleteData_Button" xml:space="preserve">
+    <value>حذف جميع البيانات</value>
+  </data>
+  <data name="DeleteData_ConfirmTitle" xml:space="preserve">
+    <value>حذف جميع البيانات</value>
+  </data>
+  <data name="DeleteData_ConfirmMessage" xml:space="preserve">
+    <value>سيؤدي هذا إلى حذف المخزون والوصفات وسجل الاستخدام وقائمة التسوق وسجل المشتريات وإعدادات التذكير وإعدادات التطبيق من هذا الجهاز نهائيا. هل تريد المتابعة؟</value>
+  </data>
+  <data name="DeleteData_DeletedTitle" xml:space="preserve">
+    <value>تم الحذف</value>
+  </data>
+  <data name="DeleteData_DeletedMessage" xml:space="preserve">
+    <value>تم حذف جميع البيانات المحلية.</value>
+  </data>
+
+  <data name="Reminder_ChannelName" xml:space="preserve">
+    <value>تذكيرات التسوق</value>
+  </data>
+  <data name="Reminder_ChannelDescription" xml:space="preserve">
+    <value>تذكيرات أسبوعية لمراجعة قائمة تسوق Kivo.</value>
+  </data>
+  <data name="Reminder_NotificationTitle" xml:space="preserve">
+    <value>يوم التسوق</value>
+  </data>
+  <data name="Reminder_NotificationText" xml:space="preserve">
+    <value>حان وقت مراجعة قائمة تسوق Kivo.</value>
+  </data>
+  <data name="Reminder_NotificationsNotAllowed" xml:space="preserve">
+    <value>الإشعارات غير مسموح بها بعد.</value>
+  </data>
+  <data name="Reminder_SetForFormat" xml:space="preserve">
+    <value>تم تعيين التذكير لـ {0}.</value>
+  </data>
+
+  <data name="Contact_Title" xml:space="preserve">
+    <value>اتصل بنا</value>
+  </data>
+  <data name="Contact_Subtitle" xml:space="preserve">
+    <value>للدعم أو أسئلة الخصوصية أو طلبات حذف البيانات، تواصل على:</value>
+  </data>
+
+  <data name="LegalIntro_Title" xml:space="preserve">
+    <value>الخصوصية والقانون</value>
+  </data>
+  <data name="LegalIntro_Welcome" xml:space="preserve">
+    <value>أهلا بك في Kivo</value>
+  </data>
+  <data name="LegalIntro_Subtitle" xml:space="preserve">
+    <value>قبل أن تبدأ، يرجى مراجعة سياسات وشروط Kivo. يتم تخزين هذه المستندات محليا ويمكن الوصول إليها لاحقا من الإعدادات &gt; الخصوصية والقانون.</value>
+  </data>
+  <data name="LegalIntro_AcceptNotice" xml:space="preserve">
+    <value>بالنقر على قبول ومتابعة، فإنك توافق على شروط الاستخدام.</value>
+  </data>
+  <data name="LegalIntro_AcceptButton" xml:space="preserve">
+    <value>قبول ومتابعة</value>
+  </data>
+
+  <data name="Disclaimer_Intro1" xml:space="preserve">
+    <value>Kivo هو أداة تنظيم وتذكير فقط.</value>
+  </data>
+  <data name="Disclaimer_Intro2" xml:space="preserve">
+    <value>Kivo لا يقدم نصائح مالية أو قانونية أو طبية أو ضريبية أو تتعلق بسلامة الطعام.</value>
+  </data>
+  <data name="Disclaimer_ResponsibilitiesTitle" xml:space="preserve">
+    <value>أنت مسؤول عن:</value>
+  </data>
+  <data name="Disclaimer_ResponsibilitiesList" xml:space="preserve">
+    <value>- التحقق من تواريخ الانتهاء وظروف التخزين&#10;- فحص حالة الطعام وسلامته قبل الاستخدام&#10;- تأكيد الأسعار والإجماليات والإحصاءات&#10;- مراجعة البيانات المدخلة للتأكد من دقتها&#10;- إدارة إعدادات إشعارات الجهاز</value>
+  </data>
+  <data name="Disclaimer_ReminderNote" xml:space="preserve">
+    <value>قد تعتمد الإشعارات والتذكيرات على إعدادات الجهاز وحدود نظام التشغيل وخيارات الأذونات. لا يمكن لـ Kivo ضمان وصول التذكيرات دائما في الوقت المحدد.</value>
+  </data>
+</root>

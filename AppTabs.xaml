@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<TabbedPage
+    x:Class="Kivo.AppTabs"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:android="clr-namespace:Microsoft.Maui.Controls.PlatformConfiguration.AndroidSpecific;assembly=Microsoft.Maui.Controls"
+    xmlns:loc="clr-namespace:Kivo"
+    xmlns:pages="clr-namespace:Kivo"
+    android:TabbedPage.ToolbarPlacement="Bottom"
+    BarBackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}"
+    BarTextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+    Title="Kivo">
+
+    <TabbedPage.ToolbarItems>
+        <ToolbarItem Text="{loc:Translate Key=Tabs_Settings}"
+                     Clicked="OnSettingsClicked">
+            <ToolbarItem.IconImageSource>
+                <FontImageSource Glyph="&#x2699;"
+                                 Size="22"
+                                 Color="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            </ToolbarItem.IconImageSource>
+        </ToolbarItem>
+    </TabbedPage.ToolbarItems>
+
+    <pages:InventoryPage Title="{loc:Translate Key=Tabs_Inventory}">
+        <pages:InventoryPage.IconImageSource>
+            <FileImageSource File="tab_inventory.png" />
+        </pages:InventoryPage.IconImageSource>
+    </pages:InventoryPage>
+
+    <pages:UsageLogPage Title="{loc:Translate Key=Tabs_Usage}">
+        <pages:UsageLogPage.IconImageSource>
+            <FileImageSource File="tab_usage.png" />
+        </pages:UsageLogPage.IconImageSource>
+    </pages:UsageLogPage>
+
+    <pages:RecipesPage Title="{loc:Translate Key=Tabs_Recipes}">
+        <pages:RecipesPage.IconImageSource>
+            <FileImageSource File="tab_recipes.png" />
+        </pages:RecipesPage.IconImageSource>
+    </pages:RecipesPage>
+
+    <pages:ShoppingListPage Title="{loc:Translate Key=Tabs_Shopping}">
+        <pages:ShoppingListPage.IconImageSource>
+            <FileImageSource File="tab_shopping.png" />
+        </pages:ShoppingListPage.IconImageSource>
+    </pages:ShoppingListPage>
+    <pages:StatisticsPage Title="{loc:Translate Key=Tabs_Stats}">
+        <pages:StatisticsPage.IconImageSource>
+            <FileImageSource File="tab_statistics.png" />
+        </pages:StatisticsPage.IconImageSource>
+    </pages:StatisticsPage>
+</TabbedPage>

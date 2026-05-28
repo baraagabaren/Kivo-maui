@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Use a visible brand primary so dialog buttons (OK/Cancel) remain readable in dark mode. -->
+    <color name="colorPrimary">#147D64</color>
+    <color name="colorPrimaryDark">#0F1115</color>
+    <color name="colorAccent">#147D64</color>
+</resources>

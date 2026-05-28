@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Kivo.Pages.SettingsPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:loc="clr-namespace:Kivo"
+    Title="{loc:Translate Key=Settings_Title}"
+    BackgroundColor="{AppThemeBinding Light=#F3F7F5, Dark=#0F1115}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="18,18,18,28" Spacing="12">
+            <Label Text="{loc:Translate Key=Settings_Title}"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                   FontSize="30"
+                   FontAttributes="Bold" />
+
+            <Label Text="{loc:Translate Key=Settings_Subtitle}"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   FontSize="14" />
+
+            <Border BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}"
+                    Stroke="{AppThemeBinding Light=#DCE6E1, Dark=#2B3240}"
+                    StrokeThickness="1"
+                    Padding="14,12">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="8" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="{loc:Translate Key=Settings_Appearance}"
+                           TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                        <VerticalStackLayout Spacing="2">
+                            <Label Text="{loc:Translate Key=Settings_Theme}"
+                                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                                   FontSize="15"
+                                   FontAttributes="Bold" />
+                            <Label Text="{Binding ThemeDescription}"
+                                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                                   FontSize="13" />
+                        </VerticalStackLayout>
+
+                        <Border Grid.Column="1"
+                                BackgroundColor="{AppThemeBinding Light=#DDF1EA, Dark=#1D3A33}"
+                                Padding="9,4"
+                                VerticalOptions="Center">
+                            <Border.StrokeShape>
+                                <RoundRectangle CornerRadius="8" />
+                            </Border.StrokeShape>
+                            <Label Text="{Binding CurrentThemeLabel}"
+                                   TextColor="{AppThemeBinding Light=#075D4C, Dark=#B8F2DF}"
+                                   FontSize="12"
+                                   FontAttributes="Bold" />
+                        </Border>
+                    </Grid>
+
+                    <Picker Title="{loc:Translate Key=Settings_Theme}"
+                            ItemsSource="{Binding ThemeOptions}"
+                            SelectedIndex="{Binding SelectedThemeIndex}"
+                            BackgroundColor="{AppThemeBinding Light=#EEF4F1, Dark=#232833}"
+                            TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                            TitleColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}" 
+                            />
+
+                    <BoxView HeightRequest="1"
+                             BackgroundColor="{AppThemeBinding Light=#DCE6E1, Dark=#2B3240}" />
+
+                    <Label Text="{loc:Translate Key=Settings_Language}"
+                           TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                           FontSize="15"
+                           FontAttributes="Bold" />
+
+                    <Label Text="{Binding LanguageStatus}"
+                           TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                           FontSize="13"
+                           LineBreakMode="WordWrap" />
+
+                    <Picker Title="{loc:Translate Key=Settings_ChooseLanguage}"
+                            ItemsSource="{Binding LanguageOptions}"
+                            SelectedIndex="{Binding SelectedLanguageIndex}"
+                            BackgroundColor="{AppThemeBinding Light=#EEF4F1, Dark=#232833}"
+                            TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                            TitleColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}" />
+
+                    <Button Text="{loc:Translate Key=Settings_ApplyLanguage}"
+                            Command="{Binding ApplyLanguageCommand}"
+                            BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}"
+                            BorderColor="{AppThemeBinding Light=#147D64, Dark=#49C5A2}"
+                            BorderWidth="1"
+                            TextColor="{AppThemeBinding Light=#075D4C, Dark=#B8F2DF}"
+                            CornerRadius="8"
+                            HeightRequest="44" />
+
+                    <BoxView HeightRequest="1"
+                             BackgroundColor="{AppThemeBinding Light=#DCE6E1, Dark=#2B3240}" />
+
+                    <Label Text="{loc:Translate Key=Settings_Currency}"
+                           TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                           FontSize="15"
+                           FontAttributes="Bold" />
+
+                    <Label Text="{Binding CurrencyStatus}"
+                           TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                           FontSize="13"
+                           LineBreakMode="WordWrap" />
+
+                    <Picker Title="{loc:Translate Key=Settings_ChooseCurrency}"
+                            ItemsSource="{Binding CurrencyOptions}"
+                            SelectedIndex="{Binding SelectedCurrencyIndex}"
+                            BackgroundColor="{AppThemeBinding Light=#EEF4F1, Dark=#232833}"
+                            TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                            TitleColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}" />
+
+                    <Button Text="{loc:Translate Key=Settings_SaveCurrency}"
+                            Command="{Binding SaveCurrencyCommand}"
+                            BackgroundColor="{AppThemeBinding Light=#147D64, Dark=#49C5A2}"
+                            TextColor="{AppThemeBinding Light=#FFFFFF, Dark=#08231C}"
+                            CornerRadius="8"
+                            HeightRequest="44" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}"
+                    Stroke="{AppThemeBinding Light=#DCE6E1, Dark=#2B3240}"
+                    StrokeThickness="1"
+                    Padding="14,12">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="8" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="{loc:Translate Key=Settings_ReminderTitle}"
+                           TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+
+                    <Label Text="{loc:Translate Key=Settings_ReminderSubtitle}"
+                           TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                           FontSize="14" />
+
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                        <VerticalStackLayout Spacing="2">
+                            <Label Text="{loc:Translate Key=Settings_Notifications}"
+                                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                                   FontSize="15"
+                                   FontAttributes="Bold" />
+                            <Label Text="{Binding ShoppingReminderStatus}"
+                                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                                   FontSize="13"
+                                   LineBreakMode="WordWrap" />
+                        </VerticalStackLayout>
+
+                        <Switch Grid.Column="1"
+                                IsToggled="{Binding IsReminderEnabled}"
+                                VerticalOptions="Center" />
+                    </Grid>
+
+                    <Picker Title="{loc:Translate Key=Settings_ReminderDayTitle}"
+                            ItemsSource="{Binding ReminderDays}"
+                            SelectedIndex="{Binding SelectedReminderDayIndex}"
+                            BackgroundColor="{AppThemeBinding Light=#EEF4F1, Dark=#232833}"
+                            TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                            TitleColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}" />
+
+                    <TimePicker Time="{Binding ReminderTime}"
+                                BackgroundColor="{AppThemeBinding Light=#EEF4F1, Dark=#232833}"
+                                TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+
+                    <Border BackgroundColor="{AppThemeBinding Light=#DDF1EA, Dark=#1D3A33}"
+                            Padding="9,4">
+                        <Border.StrokeShape>
+                            <RoundRectangle CornerRadius="8" />
+                        </Border.StrokeShape>
+                        <Label Text="{Binding ReminderSelectionLabel}"
+                               TextColor="{AppThemeBinding Light=#075D4C, Dark=#B8F2DF}"
+                               FontSize="12"
+                               FontAttributes="Bold" />
+                    </Border>
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}"
+                    Stroke="{AppThemeBinding Light=#DCE6E1, Dark=#2B3240}"
+                    StrokeThickness="1"
+                    Padding="14,12">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="8" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="{loc:Translate Key=Settings_StorageTitle}"
+                           TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+                    <Label Text="{loc:Translate Key=Settings_StorageSubtitle}"
+                           TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                           FontSize="14" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}"
+                    Stroke="{AppThemeBinding Light=#DCE6E1, Dark=#2B3240}"
+                    StrokeThickness="1"
+                    Padding="14,12">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="8" />
+                </Border.StrokeShape>
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="{loc:Translate Key=Settings_PrivacyLegalTitle}"
+                           TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}"
+                           FontSize="16"
+                           FontAttributes="Bold" />
+
+                    <Label Text="{loc:Translate Key=Settings_PrivacyLegalSubtitle}"
+                           TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                           FontSize="14"
+                           LineBreakMode="WordWrap" />
+
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <Button Text="{loc:Translate Key=Settings_PrivacyPolicy}" Clicked="OnPrivacyPolicyClicked"
+                                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}" 
+                                BorderColor="{AppThemeBinding Light=#147D64, Dark=#49C5A2}"
+                                BorderWidth="1"
+                                CornerRadius="8"
+                                TextColor="{AppThemeBinding Dark=#FFFFFF, Light=#1A1D24}"/>
+                        
+                        <Button Grid.Column="1" Text="{loc:Translate Key=Settings_TermsOfUse}" Clicked="OnTermsClicked"
+                                TextColor="{AppThemeBinding Dark=#FFFFFF, Light=#1A1D24}"
+                                BorderColor="{AppThemeBinding Light=#147D64, Dark=#49C5A2}"
+                                BorderWidth="1"
+                                CornerRadius="8"
+                                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <Button
+                                Grid.Column="0"
+                                Text="{loc:Translate Key=Settings_Disclaimer}" Clicked="OnDisclaimerClicked"
+                                TextColor="{AppThemeBinding Dark=#FFFFFF, Light=#1A1D24}"
+                                BorderColor="{AppThemeBinding Light=#147D64, Dark=#49C5A2}"
+                                BorderWidth="1"
+                                CornerRadius="8"
+                                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}" />
+
+                        <Button 
+                                Grid.Column="1"
+                                Text="{loc:Translate Key=Settings_Permissions}" Clicked="OnPermissionsClicked"
+                                TextColor="{AppThemeBinding Dark=#FFFFFF, Light=#1A1D24}"
+                                BorderColor="{AppThemeBinding Light=#147D64, Dark=#49C5A2}"
+                                BorderWidth="1"
+                                CornerRadius="8"
+                                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}" />
+                    </Grid>
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <Button Text="{loc:Translate Key=Settings_ContactUs}" Clicked="OnContactUsClicked"
+                                TextColor="{AppThemeBinding Dark=#FFFFFF, Light=#1A1D24}"
+                                BorderColor="{AppThemeBinding Light=#147D64, Dark=#49C5A2}"
+                                BorderWidth="1"
+                                CornerRadius="8"
+                                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}" />
+
+                        <Button Grid.Column="1"
+                                Text="{loc:Translate Key=Settings_DeleteAllData}" Clicked="OnDeleteData"
+                                TextColor="{AppThemeBinding Light=#B3261E, Dark=#FFB4AB}"
+                                BorderColor="{AppThemeBinding Light=#B3261E, Dark=#FFB4AB}"
+                                BorderWidth="1"
+                                CornerRadius="8"
+                                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1A1D24}" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,635 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="Tabs_Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Tabs_Inventory" xml:space="preserve">
+    <value>Inventory</value>
+  </data>
+  <data name="Tabs_Usage" xml:space="preserve">
+    <value>Usage</value>
+  </data>
+  <data name="Tabs_Recipes" xml:space="preserve">
+    <value>Recipes</value>
+  </data>
+  <data name="Tabs_Shopping" xml:space="preserve">
+    <value>Shopping</value>
+  </data>
+  <data name="Tabs_Stats" xml:space="preserve">
+    <value>Stats</value>
+  </data>
+
+  <data name="Inventory_Title" xml:space="preserve">
+    <value>Inventory</value>
+  </data>
+  <data name="UsageLog_Title" xml:space="preserve">
+    <value>Usage Log</value>
+  </data>
+  <data name="Recipes_Title" xml:space="preserve">
+    <value>Recipes</value>
+  </data>
+  <data name="ShoppingList_Title" xml:space="preserve">
+    <value>Shopping List</value>
+  </data>
+  <data name="Statistics_Title" xml:space="preserve">
+    <value>Statistics</value>
+  </data>
+
+  <data name="Settings_Title" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="Settings_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Settings_Subtitle" xml:space="preserve">
+    <value>Kivo follows your phone theme automatically.</value>
+  </data>
+  <data name="Settings_Appearance" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Theme</value>
+  </data>
+  <data name="Settings_ThemeDesc" xml:space="preserve">
+    <value>Using the phone theme.</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="Theme_System" xml:space="preserve">
+    <value>System</value>
+  </data>
+
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="Settings_LanguageDesc" xml:space="preserve">
+    <value>Choose the language you want Kivo to use.</value>
+  </data>
+  <data name="Settings_ChooseLanguage" xml:space="preserve">
+    <value>Choose language</value>
+  </data>
+  <data name="Settings_ApplyLanguage" xml:space="preserve">
+    <value>Apply language</value>
+  </data>
+  <data name="Settings_LanguageStatusFormat" xml:space="preserve">
+    <value>Language: {0}.</value>
+  </data>
+
+  <data name="Settings_Currency" xml:space="preserve">
+    <value>Currency</value>
+  </data>
+  <data name="Settings_ChooseCurrency" xml:space="preserve">
+    <value>Choose currency</value>
+  </data>
+  <data name="Settings_SaveCurrency" xml:space="preserve">
+    <value>Save currency</value>
+  </data>
+  <data name="Settings_CurrencyStatusFormat" xml:space="preserve">
+    <value>Currency: {0}.</value>
+  </data>
+
+  <data name="Settings_ReminderTitle" xml:space="preserve">
+    <value>Shopping reminder</value>
+  </data>
+  <data name="Settings_ReminderSubtitle" xml:space="preserve">
+    <value>Pick the day and time you want Kivo to remind you.</value>
+  </data>
+  <data name="Settings_Notifications" xml:space="preserve">
+    <value>Notifications</value>
+  </data>
+  <data name="Settings_ReminderDayTitle" xml:space="preserve">
+    <value>Shopping day</value>
+  </data>
+  <data name="Settings_TurnOff" xml:space="preserve">
+    <value>Turn off</value>
+  </data>
+  <data name="Settings_SaveReminder" xml:space="preserve">
+    <value>Save reminder</value>
+  </data>
+  <data name="Settings_ReminderStatusNone" xml:space="preserve">
+    <value>No shopping reminder set.</value>
+  </data>
+  <data name="Settings_ReminderStatusFormat" xml:space="preserve">
+    <value>Reminder: {0} at {1}.</value>
+  </data>
+  <data name="Settings_ReminderSelectionFormat" xml:space="preserve">
+    <value>Selected: {0} at {1}.</value>
+  </data>
+
+  <data name="Settings_StorageTitle" xml:space="preserve">
+    <value>Storage</value>
+  </data>
+  <data name="Settings_StorageSubtitle" xml:space="preserve">
+    <value>Inventory, recipes, usage, and shopping list data stay on this phone in SQLite.</value>
+  </data>
+
+  <data name="Settings_PrivacyLegalTitle" xml:space="preserve">
+    <value>Privacy &amp; Legal</value>
+  </data>
+  <data name="Settings_PrivacyLegalSubtitle" xml:space="preserve">
+    <value>Review Kivo's local-data policy, terms, permissions, and deletion options.</value>
+  </data>
+  <data name="Settings_PrivacyPolicy" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <data name="Settings_TermsOfUse" xml:space="preserve">
+    <value>Terms of Use</value>
+  </data>
+  <data name="Settings_Disclaimer" xml:space="preserve">
+    <value>Disclaimer</value>
+  </data>
+  <data name="Settings_Permissions" xml:space="preserve">
+    <value>Permissions</value>
+  </data>
+  <data name="Settings_ContactUs" xml:space="preserve">
+    <value>Contact Us</value>
+  </data>
+  <data name="Settings_DeleteAllData" xml:space="preserve">
+    <value>Delete All Data</value>
+  </data>
+
+  <data name="Common_OK" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Common_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Common_Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="Common_Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="Common_Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="Common_Quantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="Common_EnterValidNumber" xml:space="preserve">
+    <value>Please enter a valid number.</value>
+  </data>
+  <data name="Common_DeleteItemTitle" xml:space="preserve">
+    <value>Delete item</value>
+  </data>
+  <data name="Common_NoPrice" xml:space="preserve">
+    <value>No price</value>
+  </data>
+  <data name="Common_NoTotal" xml:space="preserve">
+    <value>No total</value>
+  </data>
+  <data name="Common_NoExpirationDate" xml:space="preserve">
+    <value>No expiration date</value>
+  </data>
+  <data name="Common_ExpiresFormat" xml:space="preserve">
+    <value>Expires: {0}</value>
+  </data>
+  <data name="Common_ExpiredFormat" xml:space="preserve">
+    <value>Expired: {0}</value>
+  </data>
+  <data name="Common_PdfExportTitle" xml:space="preserve">
+    <value>PDF export</value>
+  </data>
+  <data name="Common_PdfExportFailedFormat" xml:space="preserve">
+    <value>Could not export PDF: {0}</value>
+  </data>
+
+  <data name="Inventory_Subtitle" xml:space="preserve">
+    <value>Track what you have, prices, and expiration dates.</value>
+  </data>
+  <data name="Inventory_ExportPdf" xml:space="preserve">
+    <value>Export PDF</value>
+  </data>
+  <data name="Inventory_PdfTitle" xml:space="preserve">
+    <value>Inventory PDF</value>
+  </data>
+  <data name="Inventory_NewItem" xml:space="preserve">
+    <value>New item</value>
+  </data>
+  <data name="Inventory_Placeholder_ItemName" xml:space="preserve">
+    <value>Item name (e.g. Milk)</value>
+  </data>
+  <data name="Inventory_Placeholder_Quantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="Inventory_Placeholder_LowStock" xml:space="preserve">
+    <value>Low stock at</value>
+  </data>
+  <data name="Inventory_Placeholder_Category" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="Inventory_Placeholder_Unit" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="Inventory_Placeholder_Price" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="Inventory_Placeholder_Expiration" xml:space="preserve">
+    <value>Expiration date (YYYY-MM-DD)</value>
+  </data>
+  <data name="Inventory_Placeholder_Notes" xml:space="preserve">
+    <value>Notes</value>
+  </data>
+  <data name="Inventory_AddItem" xml:space="preserve">
+    <value>Add item</value>
+  </data>
+  <data name="Inventory_CurrentStock" xml:space="preserve">
+    <value>Current stock</value>
+  </data>
+  <data name="Inventory_TrackedCountFormat" xml:space="preserve">
+    <value>{0} tracked</value>
+  </data>
+  <data name="Inventory_Empty" xml:space="preserve">
+    <value>No inventory items yet.</value>
+  </data>
+  <data name="Inventory_OnHand" xml:space="preserve">
+    <value>On hand</value>
+  </data>
+  <data name="Inventory_LowAt" xml:space="preserve">
+    <value>Low at</value>
+  </data>
+  <data name="Inventory_Status_InStock" xml:space="preserve">
+    <value>In stock</value>
+  </data>
+  <data name="Inventory_Status_LowStock" xml:space="preserve">
+    <value>Low stock</value>
+  </data>
+  <data name="Inventory_Status_OutOfStock" xml:space="preserve">
+    <value>Out of stock</value>
+  </data>
+  <data name="Inventory_RunOut_OutNow" xml:space="preserve">
+    <value>Runs out now</value>
+  </data>
+  <data name="Inventory_RunOut_Format" xml:space="preserve">
+    <value>Likely runs out by {0} ({1} days)</value>
+  </data>
+  <data name="Inventory_RunOut_AddUsage" xml:space="preserve">
+    <value>Add some usage to get a run-out prediction.</value>
+  </data>
+  <data name="Inventory_DeleteItemConfirmFormat" xml:space="preserve">
+    <value>Delete '{0}' from inventory?</value>
+  </data>
+
+  <data name="UsageLog_Subtitle" xml:space="preserve">
+    <value>Record what left the shelf so run-out dates stay useful.</value>
+  </data>
+  <data name="UsageLog_PromptTitle" xml:space="preserve">
+    <value>What did you use?</value>
+  </data>
+  <data name="UsageLog_PromptSubtitle" xml:space="preserve">
+    <value>Log one item or a recipe from one place.</value>
+  </data>
+  <data name="UsageLog_LogUsageButton" xml:space="preserve">
+    <value>Log usage</value>
+  </data>
+  <data name="UsageLog_RecentUsage" xml:space="preserve">
+    <value>Recent usage</value>
+  </data>
+  <data name="UsageLog_EntriesCountFormat" xml:space="preserve">
+    <value>{0} entries</value>
+  </data>
+  <data name="UsageLog_Empty" xml:space="preserve">
+    <value>No usage logged yet.</value>
+  </data>
+  <data name="UsageLog_UsedLabel" xml:space="preserve">
+    <value>Used</value>
+  </data>
+  <data name="UsageLog_Choice_Title" xml:space="preserve">
+    <value>Log usage</value>
+  </data>
+  <data name="UsageLog_Choice_Subtitle" xml:space="preserve">
+    <value>Choose how to record what was used.</value>
+  </data>
+  <data name="UsageLog_Choice_LogItem" xml:space="preserve">
+    <value>Log item</value>
+  </data>
+  <data name="UsageLog_Choice_UseRecipe" xml:space="preserve">
+    <value>Use a recipe</value>
+  </data>
+  <data name="UsageLog_Item_Title" xml:space="preserve">
+    <value>Log item</value>
+  </data>
+  <data name="UsageLog_Item_Subtitle" xml:space="preserve">
+    <value>Tap a usual amount or enter a different one.</value>
+  </data>
+  <data name="UsageLog_Item_CustomAmount" xml:space="preserve">
+    <value>Custom amount</value>
+  </data>
+  <data name="UsageLog_Item_ChooseItem" xml:space="preserve">
+    <value>Choose item</value>
+  </data>
+  <data name="UsageLog_Item_AmountUsed" xml:space="preserve">
+    <value>Amount used</value>
+  </data>
+  <data name="UsageLog_Item_Note" xml:space="preserve">
+    <value>Note</value>
+  </data>
+  <data name="UsageLog_RecipeSearch_Title" xml:space="preserve">
+    <value>Use a recipe</value>
+  </data>
+  <data name="UsageLog_RecipeSearch_Subtitle" xml:space="preserve">
+    <value>Search and select the recipe to log.</value>
+  </data>
+  <data name="UsageLog_RecipeSearch_Placeholder" xml:space="preserve">
+    <value>Search recipe name</value>
+  </data>
+  <data name="UsageLog_RecipeSearch_Empty" xml:space="preserve">
+    <value>No recipes match that search.</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_Subtitle" xml:space="preserve">
+    <value>Edit amounts or uncheck ingredients for this use only. The saved recipe stays unchanged.</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_ItemName" xml:space="preserve">
+    <value>Inventory item name</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_Amount" xml:space="preserve">
+    <value>Amount</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_Unit" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_AddOneTime" xml:space="preserve">
+    <value>Add one-time item</value>
+  </data>
+  <data name="UsageLog_RecipeEdit_LogRecipe" xml:space="preserve">
+    <value>Log recipe</value>
+  </data>
+  <data name="UsageLog_QuickUseNote" xml:space="preserve">
+    <value>Quick use</value>
+  </data>
+
+  <data name="Recipes_Subtitle" xml:space="preserve">
+    <value>Keep simple recipe plans connected to the shopping list.</value>
+  </data>
+  <data name="Recipes_NewRecipe" xml:space="preserve">
+    <value>New recipe</value>
+  </data>
+  <data name="Recipes_Placeholder_Name" xml:space="preserve">
+    <value>Recipe name</value>
+  </data>
+  <data name="Recipes_Placeholder_Ingredients" xml:space="preserve">
+    <value>Ingredients, one per line, e.g. 2 count Eggs</value>
+  </data>
+  <data name="Recipes_Placeholder_Instructions" xml:space="preserve">
+    <value>Instructions</value>
+  </data>
+  <data name="Recipes_SaveRecipe" xml:space="preserve">
+    <value>Save recipe</value>
+  </data>
+  <data name="Recipes_SavedRecipes" xml:space="preserve">
+    <value>Saved recipes</value>
+  </data>
+  <data name="Recipes_CountFormat" xml:space="preserve">
+    <value>{0} recipes</value>
+  </data>
+  <data name="Recipes_Empty" xml:space="preserve">
+    <value>No recipes saved yet.</value>
+  </data>
+  <data name="Recipes_IngredientsLabel" xml:space="preserve">
+    <value>Ingredients</value>
+  </data>
+  <data name="Recipes_InstructionsLabel" xml:space="preserve">
+    <value>Instructions</value>
+  </data>
+  <data name="Recipes_AddToShoppingList" xml:space="preserve">
+    <value>Add ingredients to shopping list</value>
+  </data>
+  <data name="Recipes_EditTitle" xml:space="preserve">
+    <value>Edit recipe</value>
+  </data>
+  <data name="Recipes_EditUnavailable" xml:space="preserve">
+    <value>Recipe editing is not available right now.</value>
+  </data>
+  <data name="Recipes_DeleteTitle" xml:space="preserve">
+    <value>Delete recipe</value>
+  </data>
+  <data name="Recipes_DeleteConfirmFormat" xml:space="preserve">
+    <value>Delete '{0}'? This can't be undone.</value>
+  </data>
+
+  <data name="RecipeEdit_Title" xml:space="preserve">
+    <value>Edit Recipe</value>
+  </data>
+  <data name="RecipeEdit_Header" xml:space="preserve">
+    <value>Edit recipe</value>
+  </data>
+  <data name="RecipeEdit_Placeholder_Name" xml:space="preserve">
+    <value>Recipe name</value>
+  </data>
+  <data name="RecipeEdit_Placeholder_Ingredients" xml:space="preserve">
+    <value>Ingredients, one per line, e.g. 2 count Eggs</value>
+  </data>
+  <data name="RecipeEdit_Placeholder_Instructions" xml:space="preserve">
+    <value>Instructions</value>
+  </data>
+  <data name="RecipeEdit_NameTitle" xml:space="preserve">
+    <value>Recipe name</value>
+  </data>
+  <data name="RecipeEdit_NameRequired" xml:space="preserve">
+    <value>Please enter a recipe name.</value>
+  </data>
+
+  <data name="Shopping_Subtitle" xml:space="preserve">
+    <value>Used items are added automatically, and bought items stay crossed off until cleared.</value>
+  </data>
+  <data name="Shopping_AddItemTitle" xml:space="preserve">
+    <value>Add item</value>
+  </data>
+  <data name="Shopping_Placeholder_Item" xml:space="preserve">
+    <value>Shopping item</value>
+  </data>
+  <data name="Shopping_Placeholder_Quantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="Shopping_Placeholder_Unit" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="Shopping_Placeholder_Price" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="Shopping_AddToList" xml:space="preserve">
+    <value>Add to list</value>
+  </data>
+  <data name="Shopping_SuggestLowStock" xml:space="preserve">
+    <value>Suggest low stock</value>
+  </data>
+  <data name="Shopping_ClearBought" xml:space="preserve">
+    <value>Clear bought</value>
+  </data>
+  <data name="Shopping_ShareButton" xml:space="preserve">
+    <value>Share list</value>
+  </data>
+  <data name="Shopping_ExportPdfButton" xml:space="preserve">
+    <value>Export PDF</value>
+  </data>
+  <data name="Shopping_ItemsToBuyTitle" xml:space="preserve">
+    <value>Items to buy</value>
+  </data>
+  <data name="Shopping_OpenCountFormat" xml:space="preserve">
+    <value>{0} open</value>
+  </data>
+  <data name="Shopping_Empty" xml:space="preserve">
+    <value>No shopping items yet.</value>
+  </data>
+  <data name="Shopping_SetQuantityFormat" xml:space="preserve">
+    <value>Set quantity for {0}</value>
+  </data>
+  <data name="Shopping_ShareTitle" xml:space="preserve">
+    <value>Kivo shopping list</value>
+  </data>
+  <data name="Shopping_PdfTitle" xml:space="preserve">
+    <value>Shopping list PDF</value>
+  </data>
+  <data name="Shopping_Share_ToBuy" xml:space="preserve">
+    <value>To buy</value>
+  </data>
+  <data name="Shopping_Share_AlreadyBought" xml:space="preserve">
+    <value>Bought</value>
+  </data>
+  <data name="Shopping_ExpiringSoonTitle" xml:space="preserve">
+    <value>Expired / expiring soon</value>
+  </data>
+
+  <data name="Stats_Subtitle" xml:space="preserve">
+    <value>Track shopping spend, top buys, and food that needs attention.</value>
+  </data>
+  <data name="Stats_ThisMonth" xml:space="preserve">
+    <value>This month</value>
+  </data>
+  <data name="Stats_LastMonth" xml:space="preserve">
+    <value>Last month</value>
+  </data>
+  <data name="Stats_NoHistory" xml:space="preserve">
+    <value>Not enough history yet.</value>
+  </data>
+  <data name="Stats_SameSpending" xml:space="preserve">
+    <value>Same spending as last month.</value>
+  </data>
+  <data name="Stats_SavedVsLastMonthFormat" xml:space="preserve">
+    <value>Saved {0} vs last month.</value>
+  </data>
+  <data name="Stats_SpentMoreFormat" xml:space="preserve">
+    <value>Spent {0} more than last month.</value>
+  </data>
+  <data name="Stats_TopBoughtTitle" xml:space="preserve">
+    <value>Top bought</value>
+  </data>
+  <data name="Stats_TopBoughtEmpty" xml:space="preserve">
+    <value>No bought items recorded yet.</value>
+  </data>
+  <data name="Stats_ExpiringSoonTitle" xml:space="preserve">
+    <value>Expiring soon</value>
+  </data>
+  <data name="Stats_ExpiringSoonEmpty" xml:space="preserve">
+    <value>Nothing expires in the next 7 days.</value>
+  </data>
+
+  <data name="DeleteData_Title" xml:space="preserve">
+    <value>Delete All Data</value>
+  </data>
+  <data name="DeleteData_Subtitle1" xml:space="preserve">
+    <value>This permanently removes Kivo data stored on this device.</value>
+  </data>
+  <data name="DeleteData_Subtitle2" xml:space="preserve">
+    <value>This action cannot be undone.</value>
+  </data>
+  <data name="DeleteData_DeletedFromPhone" xml:space="preserve">
+    <value>Deleted from this phone:</value>
+  </data>
+  <data name="DeleteData_DeletedList" xml:space="preserve">
+    <value>- Inventory&#10;- Usage logs&#10;- Recipes&#10;- Shopping list&#10;- Purchase history and statistics&#10;- Reminder settings&#10;- App settings</value>
+  </data>
+  <data name="DeleteData_Button" xml:space="preserve">
+    <value>Delete all data</value>
+  </data>
+  <data name="DeleteData_ConfirmTitle" xml:space="preserve">
+    <value>Delete all data</value>
+  </data>
+  <data name="DeleteData_ConfirmMessage" xml:space="preserve">
+    <value>This will permanently remove inventory, recipes, usage logs, shopping list, purchase history, reminder settings, and app settings from this device. Continue?</value>
+  </data>
+  <data name="DeleteData_DeletedTitle" xml:space="preserve">
+    <value>Deleted</value>
+  </data>
+  <data name="DeleteData_DeletedMessage" xml:space="preserve">
+    <value>All local data has been deleted.</value>
+  </data>
+
+  <data name="Reminder_ChannelName" xml:space="preserve">
+    <value>Shopping reminders</value>
+  </data>
+  <data name="Reminder_ChannelDescription" xml:space="preserve">
+    <value>Weekly reminders to check the Kivo shopping list.</value>
+  </data>
+  <data name="Reminder_NotificationTitle" xml:space="preserve">
+    <value>Shopping day</value>
+  </data>
+  <data name="Reminder_NotificationText" xml:space="preserve">
+    <value>Time to check your Kivo shopping list.</value>
+  </data>
+  <data name="Reminder_NotificationsNotAllowed" xml:space="preserve">
+    <value>Notifications are not allowed yet.</value>
+  </data>
+  <data name="Reminder_SetForFormat" xml:space="preserve">
+    <value>Reminder set for {0}.</value>
+  </data>
+
+  <data name="Contact_Title" xml:space="preserve">
+    <value>Contact Us</value>
+  </data>
+  <data name="Contact_Subtitle" xml:space="preserve">
+    <value>For support, privacy questions, or data deletion requests, contact:</value>
+  </data>
+
+  <data name="LegalIntro_Title" xml:space="preserve">
+    <value>Privacy &amp; Legal</value>
+  </data>
+  <data name="LegalIntro_Welcome" xml:space="preserve">
+    <value>Welcome to Kivo</value>
+  </data>
+  <data name="LegalIntro_Subtitle" xml:space="preserve">
+    <value>Before you start, please review Kivo's policies and terms. These documents are stored locally and can be accessed later from Settings &gt; Privacy &amp; Legal.</value>
+  </data>
+  <data name="LegalIntro_AcceptNotice" xml:space="preserve">
+    <value>By tapping Accept and continue, you agree to the Terms of Use.</value>
+  </data>
+  <data name="LegalIntro_AcceptButton" xml:space="preserve">
+    <value>Accept and continue</value>
+  </data>
+
+  <data name="Disclaimer_Intro1" xml:space="preserve">
+    <value>Kivo is an organization and reminder tool only.</value>
+  </data>
+  <data name="Disclaimer_Intro2" xml:space="preserve">
+    <value>Kivo does not provide financial, legal, medical, tax, or food safety advice.</value>
+  </data>
+  <data name="Disclaimer_ResponsibilitiesTitle" xml:space="preserve">
+    <value>You are responsible for:</value>
+  </data>
+  <data name="Disclaimer_ResponsibilitiesList" xml:space="preserve">
+    <value>- Verifying expiration dates and storage conditions&#10;- Checking food condition and safety before use&#10;- Confirming prices, totals, and statistics&#10;- Reviewing entered data for accuracy&#10;- Managing device notification settings</value>
+  </data>
+  <data name="Disclaimer_ReminderNote" xml:space="preserve">
+    <value>Notifications and reminders may depend on device settings, operating system limits, and permission choices. Kivo cannot guarantee that reminders will always be delivered on time.</value>
+  </data>
+</root>

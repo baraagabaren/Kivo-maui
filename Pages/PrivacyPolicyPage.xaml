@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Kivo.Pages.PrivacyPolicyPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Privacy Policy"
+    BackgroundColor="{AppThemeBinding Light=#F3F7F5, Dark=#0F1115}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="18,18,18,28" Spacing="12">
+            <Label Text="Privacy Policy"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+
+            <Label Text="Effective Date: May 9, 2026"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}" />
+
+            <Label Text="Kivo is a local-first household inventory, shopping, and spending tracker. It helps you organize items, quantities, expiration dates, recipes, shopping tasks, prices, and reminders."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Local Data Kivo Stores"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo is designed to work without accounts or cloud storage. Most information you enter stays on your device and may include:"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+            <Label Text="- Item names and categories&#10;- Quantities, units, and notes&#10;- Expiration dates&#10;- Shopping list items and status&#10;- Recipes and ingredient lists&#10;- Usage and purchase history (for statistics)&#10;- Prices you enter and monthly totals&#10;- Reminder preferences&#10;- App settings (such as currency)"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Notifications"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo may request notification permission to send reminders for shopping tasks, low stock items, or item expiration dates."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Data Storage"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo stores app data locally on your device (SQLite). Kivo does not run a backend server for your inventory, recipes, usage, or shopping list."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Data Sharing"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo does not sell your data. Kivo does not upload the data you enter (inventory, recipes, usage, shopping list) to our own servers."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Optional Sharing and Export"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="If you choose to share a shopping list or export/share a PDF, Android opens the system share sheet and you choose the app that receives the content. Kivo does not send this data automatically and does not receive a copy of what you share."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Language Settings"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo can be used in multiple languages. Your selected app language is stored locally on your device as an app setting. Changing the app language changes the app interface only and does not change or translate the items, recipes, or notes you entered."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Security"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Your data remains on your device. You are responsible for securing your device."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Your Choices"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="You can control what you store in Kivo by editing or deleting items and logs. You can also delete all Kivo data from within the app."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Data Deletion"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="You may delete local app data from Settings > Privacy &amp; Legal > Delete All Data, or by uninstalling the app."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Children's Privacy"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="Kivo is not designed for children under 13. We do not knowingly collect personal information."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Changes"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="This policy may be updated in future app versions. The effective date will be updated when the policy changes."
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+
+            <Label Text="Contact"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light=#17211D, Dark=#FFFFFF}" />
+            <Label Text="For support, privacy questions, or data deletion requests, contact: support@example.com"
+                   TextColor="{AppThemeBinding Light=#65746D, Dark=#A0A7B4}"
+                   LineBreakMode="WordWrap" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

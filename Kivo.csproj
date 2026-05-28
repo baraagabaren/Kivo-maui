@@ -1,0 +1,96 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFrameworks>net10.0-android</TargetFrameworks>
+		<OutputType>Exe</OutputType>
+		<RootNamespace>Kivo</RootNamespace>
+		<UseMaui>true</UseMaui>
+		<SingleProject>true</SingleProject>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<MauiXamlInflator>SourceGen</MauiXamlInflator>
+		<EmbedAssembliesIntoApk>true</EmbedAssembliesIntoApk>
+
+		<ApplicationTitle>Kivo</ApplicationTitle>
+		<ApplicationId>com.kivo.app</ApplicationId>
+		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
+		<ApplicationVersion>1</ApplicationVersion>
+		<RuntimeIdentifier>android-arm64</RuntimeIdentifier>
+		<SupportedOSPlatformVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'android'">23.0</SupportedOSPlatformVersion>
+	</PropertyGroup>
+
+	<PropertyGroup Condition="'$(Configuration)' == 'Release'">
+		<AndroidKeyStore>true</AndroidKeyStore>
+		<AndroidSigningKeyStore>kivo-release.keystore</AndroidSigningKeyStore>
+		<AndroidSigningKeyAlias>kivo</AndroidSigningKeyAlias>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<MauiIcon Include="Resources\AppIcon\appicon.png" BaseSize="1024,1024" />
+		<MauiSplashScreen Include="Resources\Splash\splash.jpg" Color="#000000" />
+		<MauiImage Include="Resources\Images\*" />
+		<MauiImage Update="Resources\Images\tab_*.png" Resize="True" BaseSize="72,72" />
+		<MauiImage Update="Resources\Images\dotnet_bot.png" Resize="True" BaseSize="300,185" />
+		<MauiFont Include="Resources\Fonts\*" />
+		<MauiAsset Include="Resources\Raw\**" LogicalName="%(RecursiveDir)%(Filename)%(Extension)" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Remove="bin\**;obj\**;bin-check\**;obj-check\**" />
+		<EmbeddedResource Remove="bin\**;obj\**;bin-check\**;obj-check\**" />
+		<MauiXaml Remove="bin\**;obj\**;bin-check\**;obj-check\**" />
+		<None Remove="bin\**;obj\**;bin-check\**;obj-check\**" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.Maui.Controls" Version="10.0.60" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="10.0.7" />
+		<PackageReference Include="SkiaSharp" Version="3.119.2" />
+		<PackageReference Include="Xamarin.AndroidX.DrawerLayout" Version="1.2.0.20" />
+
+		<!-- Explicit AndroidX versions to avoid NU1608 warnings from older transitive constraints. -->
+		<PackageReference Include="Xamarin.AndroidX.Activity.Ktx" Version="1.12.4.1" />
+		<PackageReference Include="Xamarin.AndroidX.Fragment.Ktx" Version="1.8.9.2" />
+		<PackageReference Include="Xamarin.AndroidX.Lifecycle.Runtime.Ktx" Version="2.10.0.2" />
+		<PackageReference Include="Xamarin.AndroidX.Lifecycle.Runtime.Ktx.Android" Version="2.10.0.2" />
+		<PackageReference Include="Xamarin.AndroidX.Lifecycle.ViewModel.Ktx" Version="2.10.0.2" />
+		<PackageReference Include="Xamarin.AndroidX.Lifecycle.Process" Version="2.10.0.2" />
+		<PackageReference Include="Xamarin.AndroidX.SavedState.SavedState.Ktx" Version="1.4.0.2" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<MauiXaml Update="Pages\ContactUsPage.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\RecipeEditPage.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\DeleteDataPage.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\DisclaimerPage.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\LegalIntroPage.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\PermissionsPage.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\PrivacyPolicyPage.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+		<MauiXaml Update="Pages\TermsPage.xaml">
+			<Generator>MSBuild:Compile</Generator>
+		</MauiXaml>
+	</ItemGroup>
+
+	<Target Name="DedupXamarinBuildDownloadAndroidAarLibrary" BeforeTargets="ResolveLibraryProjectImports">
+		<ItemGroup>
+			<_DedupAars Include="@(XamarinBuildDownloadAndroidAarLibrary-&gt;Distinct())" />
+			<XamarinBuildDownloadAndroidAarLibrary Remove="@(XamarinBuildDownloadAndroidAarLibrary)" />
+			<XamarinBuildDownloadAndroidAarLibrary Include="@(_DedupAars)" />
+		</ItemGroup>
+	</Target>
+
+</Project>
